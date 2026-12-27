@@ -1,8 +1,19 @@
-# Quisition Skill Animasi
+# Quisition Skill Animasi — YouTube Storytelling
 
-Claude Agent Skill untuk membantu proses kreatif dan teknis animasi: 2D, 3D, karakter, motion graphics, VFX, AI video, Blender, dan animasi web.
+Claude Agent Skill untuk kreator individu yang membuat animasi cerita/storytelling dan menerbitkannya di YouTube dalam format Shorts maupun video panjang.
 
-## Struktur
+## Fokus kemampuan
+
+- Strategi channel, pilar konten, dan format serial.
+- Pengembangan ide, premis, karakter, konflik, twist, dan ending.
+- Naskah narasi/dialog dan pacing.
+- Storyboard, shot list, animatic, character bible, dan asset list.
+- Prompt AI video/image per scene dengan perhatian pada konsistensi.
+- Workflow produksi 2D, 3D, Blender, AI video, editing, voice, musik, dan sound design.
+- Adaptasi cerita panjang menjadi Shorts.
+- Judul, thumbnail, deskripsi, subtitle, chapter, dan checklist publikasi.
+
+## Struktur repository
 
 ```text
 SKILL.md
@@ -11,37 +22,43 @@ references/
   animation-principles.md
   storyboard-shotlist.md
   web-animation.md
+  youtube-storytelling.md
+  youtube-publishing-checklist.md
 examples/
   sample-brief.md
+  sample-youtube-story-pack.md
 ```
 
-## Menggunakan di Claude.ai
+## Instalasi Claude.ai
 
-1. Unduh ZIP repository dari tombol **Code → Download ZIP**.
-2. Pastikan file `SKILL.md` berada di tingkat teratas ZIP. Jika ZIP hasil unduhan membungkus file dalam satu folder, buat ZIP baru dari isi folder tersebut.
-3. Di Claude.ai, buka pengaturan **Capabilities / Skills** (nama menu dapat berubah).
-4. Aktifkan Skills dan code execution jika diminta.
-5. Tambahkan skill dengan mengunggah ZIP.
-6. Aktifkan skill dan uji dengan contoh di bawah.
+1. Unduh repository melalui **Code → Download ZIP**.
+2. Pastikan `SKILL.md` berada di tingkat teratas ZIP.
+3. Buka pengaturan Claude dan cari menu Skills/Capabilities (nama menu dapat berubah).
+4. Aktifkan Skills dan code execution bila diminta.
+5. Unggah ZIP sebagai custom Skill, lalu aktifkan.
+6. Uji dengan salah satu contoh prompt di bawah.
 
-Ketersediaan custom Skills bergantung pada paket Claude dan pengaturan akun.
+Ketersediaan custom Skills bergantung pada paket dan pengaturan akun Claude.
 
-## Menggunakan di Claude Code
+## Instalasi Claude Code
 
-Salin isi repository ke:
-
+Salin folder skill ke:
 - Personal: `~/.claude/skills/quisition-skill-animasi/`
 - Project: `.claude/skills/quisition-skill-animasi/`
 
-Pastikan `SKILL.md` berada langsung di dalam folder skill.
+Pastikan `SKILL.md` berada langsung di dalam folder tersebut.
 
-## Uji cepat
+## Prompt uji
 
-- "Buat storyboard animasi 20 detik untuk iklan minuman."
-- "Buat prompt AI video animasi 3D seekor burung terbang di kota futuristik."
-- "Buat animasi loading CSS yang mendukung prefers-reduced-motion."
-- "Jelaskan workflow walk cycle sederhana di Blender."
+- "Buat cerita animasi Shorts 40 detik tentang seekor kucing yang ingin jadi astronot."
+- "Kembangkan cerita animasi 6 menit dengan struktur tiga babak dan ending emosional."
+- "Buat character bible dan visual bible untuk serial animasi."
+- "Adaptasi video panjang ini menjadi dua Shorts dengan cerita mandiri."
+- "Buat production pack: naskah, storyboard, prompt AI video per shot, dan sound design."
+- "Siapkan paket publikasi YouTube: judul, konsep thumbnail, deskripsi, subtitle, dan checklist."
 
-## Kontribusi
+## Catatan penggunaan
 
-Ajukan perubahan melalui pull request. Sertakan alasan, contoh input/output, dan dampak pada workflow.
+Skill ini membantu merencanakan dan menghasilkan materi kerja. Skill tidak otomatis merender video, membuat thumbnail final, mengunggah video, atau menjamin performa/monetisasi. Gunakan tool produksi yang sesuai dan tinjau hasil sebelum publikasi.
+
+Untuk spesifikasi upload dan kebijakan platform, periksa dokumentasi YouTube terbaru karena ketentuan dapat berubah.
