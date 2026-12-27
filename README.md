@@ -1,20 +1,16 @@
-# Quisition Skill Animasi — YouTube Storytelling
+# Quisition Skill Animasi — YouTube Storytelling Studio
 
-Claude Agent Skill untuk kreator individu yang membuat animasi cerita/storytelling dan menerbitkannya di YouTube dalam format Shorts maupun video panjang.
+Claude Agent Skill untuk kreator animasi storytelling di YouTube: Shorts dan video panjang. Fokus pada cerita, kontinuitas karakter, produksi realistis, dan kamera sinematik yang termotivasi alur.
 
-## Fokus kemampuan
+## Kemampuan
+- Strategi channel, brand bible, serial, dan worldbuilding.
+- Premis, karakter, konflik, naskah, pacing, payoff.
+- Storyboard, shot list, animatic, character bible, asset reuse.
+- **Quisition Cinematic Camera Director (QCCD):** camera language, emotional camera choices, continuity, prompt AI video, implementasi Blender.
+- Workflow 2D/3D/Blender/AI video, editing, voice, musik, sound design.
+- Adaptasi Shorts/long-form, packaging, dan quality assurance.
 
-- Strategi channel, pilar konten, dan format serial.
-- Pengembangan ide, premis, karakter, konflik, twist, dan ending.
-- Naskah narasi/dialog dan pacing.
-- Storyboard, shot list, animatic, character bible, dan asset list.
-- Prompt AI video/image per scene dengan perhatian pada konsistensi.
-- Workflow produksi 2D, 3D, Blender, AI video, editing, voice, musik, dan sound design.
-- Adaptasi cerita panjang menjadi Shorts.
-- Judul, thumbnail, deskripsi, subtitle, chapter, dan checklist publikasi.
-
-## Struktur repository
-
+## Struktur
 ```text
 SKILL.md
 README.md
@@ -24,41 +20,24 @@ references/
   web-animation.md
   youtube-storytelling.md
   youtube-publishing-checklist.md
+  qccd-cinematic-camera.md
+  quistion-brand-bible.md
+  five-day-maturity-test.md
 examples/
   sample-brief.md
   sample-youtube-story-pack.md
 ```
 
-## Instalasi Claude.ai
-
-1. Unduh repository melalui **Code → Download ZIP**.
-2. Pastikan `SKILL.md` berada di tingkat teratas ZIP.
-3. Buka pengaturan Claude dan cari menu Skills/Capabilities (nama menu dapat berubah).
-4. Aktifkan Skills dan code execution bila diminta.
-5. Unggah ZIP sebagai custom Skill, lalu aktifkan.
-6. Uji dengan salah satu contoh prompt di bawah.
-
-Ketersediaan custom Skills bergantung pada paket dan pengaturan akun Claude.
-
-## Instalasi Claude Code
-
-Salin folder skill ke:
-- Personal: `~/.claude/skills/quisition-skill-animasi/`
-- Project: `.claude/skills/quisition-skill-animasi/`
-
-Pastikan `SKILL.md` berada langsung di dalam folder tersebut.
+## Instalasi
+Claude.ai: unduh ZIP melalui Code → Download ZIP, pastikan SKILL.md di root ZIP, lalu unggah sebagai custom Skill melalui pengaturan Skills/Capabilities dan aktifkan.
+Claude Code: salin ke `~/.claude/skills/quisition-skill-animasi/` atau `.claude/skills/quisition-skill-animasi/` di project.
 
 ## Prompt uji
+- "Buat Shorts 50 detik dengan Tavi dan QCCD camera sheet."
+- "Buat cerita 6 menit dengan naskah, storyboard, dan arahan kamera sinematik."
+- "Rancang Follow Path camera dan target rig di Blender untuk adegan terbang."
+- "Audit character continuity, camera continuity, audio, dan kesiapan publikasi."
+- "Adaptasi episode panjang menjadi dua Shorts mandiri."
 
-- "Buat cerita animasi Shorts 40 detik tentang seekor kucing yang ingin jadi astronot."
-- "Kembangkan cerita animasi 6 menit dengan struktur tiga babak dan ending emosional."
-- "Buat character bible dan visual bible untuk serial animasi."
-- "Adaptasi video panjang ini menjadi dua Shorts dengan cerita mandiri."
-- "Buat production pack: naskah, storyboard, prompt AI video per shot, dan sound design."
-- "Siapkan paket publikasi YouTube: judul, konsep thumbnail, deskripsi, subtitle, dan checklist."
-
-## Catatan penggunaan
-
-Skill ini membantu merencanakan dan menghasilkan materi kerja. Skill tidak otomatis merender video, membuat thumbnail final, mengunggah video, atau menjamin performa/monetisasi. Gunakan tool produksi yang sesuai dan tinjau hasil sebelum publikasi.
-
-Untuk spesifikasi upload dan kebijakan platform, periksa dokumentasi YouTube terbaru karena ketentuan dapat berubah.
+## Batas kemampuan
+Skill merancang materi dan instruksi; tidak otomatis merender, mengedit, mengunggah, atau menjamin hasil AI. Quisition Stories dan Tavi masih draft kreatif; lakukan persetujuan dan pemeriksaan merek/kemiripan sebelum penggunaan komersial. Verifikasi detail Blender dan kebijakan YouTube pada dokumentasi resmi terbaru.
