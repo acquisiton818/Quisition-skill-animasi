@@ -4,6 +4,7 @@ Skill Claude yang difokuskan pada storytelling animasi 3D untuk YouTube Shorts d
 
 ## Fokus utama
 - Story development dengan gerbang mutu sebelum prompt visual.
+- Unexpected Story Engine: hook tiga detik, ide tak lazim, dan pengungkapan bertahap.
 - Karakter 3D ekspresif: facial expressions, body language, skeleton/armature, rig controls, acting, lip sync.
 - Environment 3D: layout, staging, material, depth, atmospheric design.
 - Cinematic lighting: key/fill/rim/practical, mood, shadow, exposure, continuity.
@@ -21,6 +22,7 @@ SKILL.md
 references/
   youtube-storytelling.md
   story-maturity-gate.md
+  unexpected-story-engine.md
   3d-character-rig-expression.md
   3d-environment-lighting.md
   qccd-cinematic-camera.md
