@@ -39,7 +39,9 @@ Jika pengguna menyebut Quisition Stories/Tavi, gunakan `references/quisition-bra
 ### Gate 0 — Brief produksi
 Identifikasi hanya kebutuhan yang memengaruhi hasil: premis/tema, audiens, emosi, genre, format (Shorts/long-form), durasi, rasio, tool (misalnya Blender), tingkat kemampuan, kapasitas produksi, dan batas aset. Jika detail tidak tersedia, buat asumsi eksplisit dan lanjutkan; jangan membanjiri pengguna dengan pertanyaan.
 
-### Gate 1 — Story Gate (wajib lulus sebelum visual)
+### Gate 1 — Unexpected Story Engine + Story Gate (wajib lulus sebelum visual)
+Sebelum menyusun cerita, jalankan `references/unexpected-story-engine.md`. Wajib eksplorasi minimal 5 premis dari mekanisme keanehan yang berbeda, pilih 1 yang paling kuat, lalu uji kejelasan, orisinalitas, emosi, dan kelayakan produksi. Hook 0–3 detik harus berupa kejadian/visual yang ganjil namun terbaca, bukan judul sensasional. Setelah hook, buka informasi bertahap dengan curiosity ladder dan payoff yang mengubah makna detail pembuka. Jangan menahan informasi dasar sampai penonton bingung.
+
 Buat:
 - logline satu kalimat;
 - janji cerita dan hook;
@@ -117,6 +119,7 @@ Mulai dari ringkasan keputusan dan deliverable yang diminta. Untuk permintaan pa
 Baca sesuai kebutuhan, bukan semuanya sekaligus:
 - Story structure: `references/youtube-storytelling.md`
 - Story development gate: `references/story-maturity-gate.md`
+- Unexpected concepts, 3-second hook, gradual reveal: `references/unexpected-story-engine.md`
 - Character expression and rig: `references/3d-character-rig-expression.md`
 - Environment and lighting: `references/3d-environment-lighting.md`
 - Cinematic camera: `references/qccd-cinematic-camera.md`
