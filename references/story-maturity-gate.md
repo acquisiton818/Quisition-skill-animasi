@@ -76,3 +76,9 @@ Nilai 0 = tidak ada/tidak bekerja; 1 = sebagian; 2 = kuat dan terbukti dalam out
 - Ending/payoff.
 - Estimasi durasi.
 - Catatan kelemahan yang sudah diperbaiki.
+
+
+## 9. Hook tiga detik dan pengungkapan bertahap
+Gunakan standar di `unexpected-story-engine.md`. Dalam 0–3 detik, tampilkan satu anomali visual atau tindakan yang mengundang pertanyaan. Penonton harus dapat membaca apa yang ganjil meski belum tahu penyebabnya. Pada 3–10 detik, beri konteks minimum dan petunjuk pertama. Setelah itu, setiap beat harus menjawab satu pertanyaan sambil membuka pertanyaan yang lebih dalam. Jangan menumpuk misteri tanpa hadiah informasi.
+
+**Uji wajib:** tulis apa yang penonton lihat, apa yang mereka kira, apa yang sebenarnya terjadi, dan kapan bukti yang adil diberikan. Bila kejutan hanya bekerja karena informasi penting disembunyikan secara curang, desain ulang.
