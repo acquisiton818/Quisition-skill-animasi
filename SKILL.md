@@ -1,5 +1,5 @@
 ---
-name: qu isition-skill-animasi
+name: quisition-skill-animasi
 description: Membantu merancang, merencanakan, membuat prompt, memproduksi, dan mengevaluasi animasi 2D, 3D, karakter, motion graphics, VFX, video generatif, Blender, serta animasi web. Gunakan saat pengguna meminta ide animasi, storyboard, shot list, prompt video, workflow produksi, atau kode animasi.
 ---
 
