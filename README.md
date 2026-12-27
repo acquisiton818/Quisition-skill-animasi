@@ -25,7 +25,7 @@ references/
   3d-environment-lighting.md
   qccd-cinematic-camera.md
   storyboard-shotlist.md
-  quistion-brand-bible.md
+  quisition-brand-bible.md
   claude-free-workflow.md
   youtube-publishing-checklist.md
 ```
