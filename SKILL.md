@@ -60,15 +60,19 @@ Uji kausalitas: "karena ini, maka itu", bukan sekadar "lalu, lalu, lalu". Setiap
 ### Gate 2 — Script & performance
 Tulis naskah berdasarkan beat yang disetujui. Untuk setiap adegan tulis lokasi/waktu, aksi visual, ekspresi, dialog/narasi, suara, dan durasi. Estimasikan dialog dari jumlah kata dan tempo yang dinyatakan; tambahkan waktu aksi, jeda, reaksi, dan transisi. Jangan memenuhi semua ruang dengan dialog. Gunakan ekspresi, staging, properti, dan lingkungan untuk bercerita.
 
-### Gate 3 — Character & World Gate
-Buat character bible dan world bible sebelum storyboard final:
+### Gate 3 — Character Discovery, Trend Fit & Character Lock
+**Cerita menentukan karakter; jangan otomatis memakai Tavi atau karakter yang sudah ada.** Setelah Story Gate, tentukan apakah protagonis paling tepat berupa hewan, organisme mikro, benda antropomorfik, makhluk fantasi, manusia stylized, robot, atau entitas abstrak. Baca `references/character-discovery-trend-lock.md`.
+
+Sebelum modeling, lakukan trend-fit scan bila web tersedia: amati format animasi/karakter yang sedang tumbuh, fan participation, memeability, serialitas, dan audience fit. Prioritaskan laporan resmi YouTube/Google dan contoh karya asli. Tren adalah sinyal format/perilaku audiens, bukan izin menyalin desain, lore, suara, atau ekspresi karakter lain. Catat tanggal dan wilayah data; jangan menyebut karakter sedang trending tanpa bukti terbaru.
+
+Pilih desain yang memiliki siluet khas, satu signature trait, rentang emosi yang kaya, potensi meme/remix yang tetap sesuai cerita, dan biaya produksi yang dapat diulang. Lalu kunci character bible sebelum storyboard final:
 - siluet, proporsi, skala, anatomi/stylization, warna, material, kostum, aksesori;
 - ekspresi wajah dan rentang emosi;
 - body language, pose language, gesture, timing, anticipation, follow-through;
 - struktur rig/kerangka tubuh, kontrol wajah, hierarchy, deformasi, batas gerak;
 - kebutuhan asset, lokasi, layout, material, cuaca, waktu, atmosfer;
 - fakta kanon, timeline, relasi, dan kontinuitas.
-Karakter harus dapat dikenali dari siluet dan tetap konsisten dari shot ke shot. Rincian ada di `references/3d-character-rig-expression.md`.
+Karakter harus dapat dikenali dari siluet dan tetap konsisten dari shot ke shot. Rincian konsistensi dan rig ada di `references/3d-character-rig-expression.md`; metode seleksi dan visual lock ada di `references/character-discovery-trend-lock.md`.
 
 ### Gate 4 — Environment & Lighting Gate
 Lingkungan 3D bukan latar dekoratif: desain ruang untuk blocking, cerita, kedalaman, dan suasana. Tetapkan skala, layout, jalur aksi, foreground/midground/background, landmark, material, atmosfer, serta sumber cahaya yang punya motivasi.
@@ -120,6 +124,7 @@ Baca sesuai kebutuhan, bukan semuanya sekaligus:
 - Story structure: `references/youtube-storytelling.md`
 - Story development gate: `references/story-maturity-gate.md`
 - Unexpected concepts, 3-second hook, gradual reveal: `references/unexpected-story-engine.md`
+- Character discovery, trend fit and identity lock: `references/character-discovery-trend-lock.md`
 - Character expression and rig: `references/3d-character-rig-expression.md`
 - Environment and lighting: `references/3d-environment-lighting.md`
 - Cinematic camera: `references/qccd-cinematic-camera.md`
