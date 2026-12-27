@@ -21,7 +21,7 @@ references/
   youtube-storytelling.md
   youtube-publishing-checklist.md
   qccd-cinematic-camera.md
-  quistion-brand-bible.md
+  quisition-brand-bible.md
   five-day-maturity-test.md
 examples/
   sample-brief.md
