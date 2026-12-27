@@ -109,3 +109,31 @@ Checklist:
 | Jaw/mouth | | | | |
 
 Jika tool/versi Blender belum diketahui, jelaskan konsep dan node/control secara umum; jangan mengarang nama tombol atau menu.
+
+
+## 9. Character identity lock — konsistensi lintas shot/episode
+Setelah desain disetujui, buat satu **canonical character spec** yang menjadi sumber kebenaran. Jangan mendesain ulang karakter pada setiap prompt.
+
+Wajib dikunci:
+- silhouette dan rasio proporsi (head/body, torso/limb, eye spacing);
+- bentuk landmark wajah: mata, kelopak, alis, hidung/paruh, mulut, rahang;
+- palet warna dengan nilai/hex dan material;
+- aksesori, kostum, pola, bekas luka, asimetri, dan sisi penempatannya;
+- tinggi relatif terhadap prop dan karakter lain;
+- neutral pose, front/side/three-quarter/back model sheet;
+- expression sheet dengan intensitas 0–1 dan aturan kombinasi;
+- rig/armature version, nama kontrol utama, batas deformasi;
+- voice profile, ritme bicara, gesture signature, locomotion style;
+- hal yang tidak boleh berubah dan perubahan yang hanya boleh terjadi sebagai perkembangan cerita.
+
+**Continuity protocol per shot:**
+1. Tempel ringkasan identitas karakter yang sama pada setiap prompt/brief shot.
+2. Gunakan reference sheet yang sama, bukan gambar hasil generasi sebelumnya yang belum diverifikasi.
+3. Cocokkan siluet, rasio, warna, landmark wajah, aksesori, dan sisi asimetri.
+4. Catat variasi yang disengaja (ekspresi, pose, lighting, kostum jika cerita mengizinkan).
+5. Tolak hasil yang mengubah identitas; lakukan regenerasi/perbaikan, bukan menerima drift.
+6. Simpan versi dan changelog. Perubahan desain hanya lewat character design approval.
+
+**Expression continuity:** ekspresi boleh berubah, tetapi anatomi wajah tidak. Buat expression map untuk emosi utama; gunakan perubahan kelopak, pupil, alis, rahang, mulut, dan pose tubuh yang sesuai dengan rig karakter. Hindari membuat mata/mulut berganti ukuran atau posisi secara acak antar-shot kecuali itu bahasa deformasi yang memang dipilih sejak awal.
+
+**Minimum character lock deliverables:** model sheet, color/material sheet, expression sheet, proportion guide, turntable/reference views, rig control map, voice/acting guide, negative constraints, continuity checklist.
